@@ -202,17 +202,19 @@
     <p>NaviGPX reads your device's hardware magnetometer and accelerometer sensors in real-time to orient the compass needle and rotate the map in "Heading-Up" mode to align with the direction you are facing. Sensor data is processed live in volatile memory and is never logged, stored, or transmitted.</p>
 
     <h2>5. Zero Data Sale or Location Sharing</h2>
-    <p><strong>We DO NOT sell, rent, monetize, or transmit your GPS location data, routes, or personal files to any third parties or advertisers.</strong></p>
+    <p><strong>We DO NOT sell, rent, or transmit your precise/background GPS location data, GPX routes, or personal files to any third parties or advertisers.</strong></p>
     <ul>
-      <li>No advertising networks or behavioral ad-targeting SDKs are integrated into the application.</li>
+      <li>Your live GPS trail coordinates and imported GPX/PDF files are never shared with advertising networks.</li>
       <li>No account registration, login, username, email address, or phone number is required to use any feature of NaviGPX.</li>
     </ul>
 
-    <h2>6. Third-Party Services (OpenStreetMap &amp; Google Analytics)</h2>
+    <h2>6. Third-Party Services (OpenStreetMap, Google Analytics &amp; Google AdMob)</h2>
     <h3>A. OpenStreetMap Tiles</h3>
     <p>When the application is in ONLINE mode, map image tiles are fetched over encrypted HTTPS from the public OpenStreetMap Foundation servers (<code>tile.openstreetmap.org</code>). OpenStreetMap receives standard HTTP request headers necessary to deliver tile graphics. <strong>No user GPS coordinates, track geometries, or device identifiers are ever transmitted to map servers.</strong> When OFFLINE mode is enabled, network connections are completely paused, and tiles are loaded exclusively from local storage.</p>
     <h3>B. Google Analytics for Firebase</h3>
-    <p>NaviGPX uses <strong>Google Analytics for Firebase</strong> (Google LLC) solely for anonymous, aggregated app usage statistics (such as screen views, feature usage counts, language selection, and app diagnostics) to help us improve stability and usability. <strong>No GPS coordinates, trail paths, or local GPX/PDF files are ever sent to Google Analytics.</strong> Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.</p>
+    <p>NaviGPX uses <strong>Google Analytics for Firebase</strong> (Google LLC) solely for anonymous, aggregated app usage statistics (such as screen views, feature usage counts, language selection, and app diagnostics) to help us improve stability and usability. <strong>No GPS coordinates, trail paths, or local GPX/PDF files are ever sent to Google Analytics.</strong></p>
+    <h3>C. Google AdMob &amp; Advertising ID</h3>
+    <p>To support free ongoing development, NaviGPX displays banners and occasional non-intrusive interstitial ads served by <strong>Google AdMob</strong> (Google LLC) when online. Google AdMob may process your device's Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>) and standard ad-serving diagnostics for ad delivery, frequency capping, and fraud prevention. You may reset or opt out of personalized ads at any time in <code>Android Settings &gt; Privacy &gt; Ads</code>. Learn more at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policies</a>.</p>
 
     <h2>7. Data Retention, Security, and User Deletion Rights</h2>
     <p>Because NaviGPX is built upon an offline-first architecture, your navigational data does not reside on external cloud servers, eliminating the risk of remote server data breaches. You maintain complete ownership and control over your locally stored data:</p>
@@ -234,7 +236,7 @@
     <p>
       <strong>Developer:</strong> SoftGuide<br>
       <strong>Application:</strong> NaviGPX<br>
-      <strong>Email:</strong> <a href="mailto:softguide.cs@gmail.com">support@softguide.id</a><br>      
+      <strong>Email:</strong> <a href="mailto:softguide.cs@gmail.com">softguide.cs@gmail.com</a><br>      
     </p>
 
     <footer>
